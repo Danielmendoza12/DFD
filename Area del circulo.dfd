@@ -1,0 +1,33 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+55
+'en este programa se puede hayar el area de un circulo'
+4
+1
+39
+'por favor digite el radio del circulo'
+5
+1
+1
+a
+6
+2
+2
+pi
+6
+3.1416
+1
+b
+6
+pi*a^2
+4
+1
+28
+'el area del circulo es ' ,b
+1

@@ -1,0 +1,29 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+51
+'En este programa te dara el promedio de 3 numeros'
+4
+1
+47
+'por favor ingresa los 3 numeros que necesitas'
+5
+1
+5
+a,b,c
+6
+1
+1
+d
+9
+(a+b+c)/3
+4
+1
+23
+'El promedio seria ', d
+1

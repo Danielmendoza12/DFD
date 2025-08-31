@@ -1,0 +1,45 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+120
+'En este programa puedes solucionar ecuaciones cuadraticas si los valores que ingreses son compatibles para su solucion'
+4
+1
+37
+'Por favor coloca un numero natural' 
+5
+1
+1
+a
+4
+1
+39
+'porfavor coloca un numero en negativo'
+5
+1
+1
+b
+4
+1
+41
+'Porfavor coloca otro numero en negativo'
+5
+1
+1
+c
+6
+1
+1
+x
+35
+((-b)+-(b^2-((4*a)*c))^(1/2))/(2*a)
+4
+1
+38
+'El resultado de la ecuacion seria ',x
+1
